@@ -1,0 +1,116 @@
+#mainContacto {
+    background: url("/pagina/imagenes/fondoForm.jpg") no-repeat center center;
+    background-size: cover;
+    text-align: center;
+    width: 100%;
+    min-height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#contenedorFormulario {
+    position: relative;
+    width: 600px;
+    margin: 50px;
+    padding: 30px 50px;
+    background-color: rgba(200, 200, 200, 0.7); 
+    text-align: left;
+    box-shadow: 3px 0px 8px rgba(0, 0, 0, 0.4);
+    border-radius: 5px;
+    box-sizing: border-box; 
+}
+
+#contenedorFormulario h1 {
+    position: absolute;
+    top: -16px;
+    right: 30px; 
+    background-color: rgba(255, 255, 255, 0.7);
+    font-family: 'Aguafina Script', cursive;
+    font-style: italic;
+    color: #333;
+    letter-spacing: 5px;
+    text-shadow: 0px 0px 2px #777;
+    padding: 5px 15px;
+    margin: 0;
+    white-space: nowrap;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+}
+
+.form-group {
+    position: relative;
+    margin-bottom: 15px;
+}
+
+#formContacto input:not([type="submit"]), 
+#formContacto textarea {
+    display: block;
+    border: 1px solid #e5e5e5;
+    background-color: rgba(255, 255, 255, 0.3); 
+    box-shadow: 0px 1px 4px rgba(0,0,0,0.3), inset 0px 0px 40px rgba(0,0,0,0.1);
+    color: #000;
+    font-weight: bold;
+    padding: 8px 10px 8px 45px;
+    transition: all 0.4s ease-in-out;
+    background-repeat: no-repeat;
+    background-position: 12px center;
+    width: 100%; 
+    box-sizing: border-box;
+    outline: none;
+}
+
+
+#nombre, #email {
+    height: 40px;
+    width: 350px !important; 
+}
+
+/* Iconos */
+#nombre { background-image: url("/pagina/imagenes/icon-nombre.png"); }
+#email { background-image: url("/pagina/imagenes/icon-correo.png"); }
+#mensaje { 
+    background-image: url("/pagina/imagenes/icon-mensaje.png"); 
+    background-position: 12px 12px;
+    height: 150px;
+    font-family: Arial, sans-serif;
+    resize: vertical; 
+}
+
+
+#nombre:focus, #email:focus {
+    width: 400px !important;
+    background-color: rgba(255, 255, 255, 0.9);
+    box-shadow: 0px 0px 12px rgba(255, 255, 255, 1);
+}
+
+#mensaje:focus {
+    background-color: rgba(255, 255, 255, 0.9);
+    box-shadow: 0px 0px 12px rgba(255, 255, 255, 1);
+}
+
+.required-mark::after {
+    content: ' *';
+    color: #333;
+    font-weight: bold;
+    font-size: 1.2rem;
+    position: absolute;
+    top: 8px;
+    margin-left: 8px;
+}
+
+#enviar {
+    margin-top: 10px;
+    padding: 10px 30px;
+    border: 1px solid #434343;
+    color: white;
+    background: linear-gradient(to bottom, #5e5e5e, #2a2a2a);
+    box-shadow: inset 0px 1px 1px #353535;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+#enviar:hover {
+    background: linear-gradient(to top, #5e5e5e, #2a2a2a);
+}
